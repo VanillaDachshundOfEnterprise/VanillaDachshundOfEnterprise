@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hello there, I'm VanillaDachshundOfEnterprise
 
-<!--
-**VanillaDachshundOfEnterprise/VanillaDachshundOfEnterprise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher · Rust
 
-Here are some ideas to get you started:
+I'm a security researcher. Just a dev and a terminal.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 📍 Based in Edinburgh, United Kingdom
+- 💬 Ask me about side projects
+
+## Languages
+
+- Speaks Polish, Hindi & a bit of Korean
+
+## Right now
+
+- 🧪 Exploring distributed systems
+- 📚 Learning Bash and Julia
+- 🔨 Building a small CLI tool
+
+_That's all for now — have a great day._
